@@ -32,7 +32,7 @@
 
 - > 한 시퀀스의 의미론적 관련 단어를 다른 시퀀스의 각각의 단어에 매핑할 수 있다.
 
-[https://lh7-us.googleusercontent.com/R0EdG1Ast0KLTofGP_L80qNxVpbhdG8RjlZHjDxptxyaeEQZv7vn2DywFKxsFcPLLcy7nhhTSpu0bCgpR83pZik-Ux7ElUTsw6gI5RlJzhOZw8kKz8JS_6UAI8xdZxiClANzLnTjaZNaqLjCHOPEfpU](https://lh7-us.googleusercontent.com/R0EdG1Ast0KLTofGP_L80qNxVpbhdG8RjlZHjDxptxyaeEQZv7vn2DywFKxsFcPLLcy7nhhTSpu0bCgpR83pZik-Ux7ElUTsw6gI5RlJzhOZw8kKz8JS_6UAI8xdZxiClANzLnTjaZNaqLjCHOPEfpU)
+[https://lh7-us.googleusercontent.com/R0EdG1Ast0KLTofGP_L80qNxVpbhdG8RjlZHjDxptxyaeEQZv7vn2DywFKxsFcPLLcy7nhhTSpu0bCgpR83pZik-Ux7ElUTsw6gI5RlJzhOZw8kKz8JS_6UAI8xdZxiClANzLnTjaZNaqLjCHOPEfpU](https://lh7-us.googleusercontent.com/R0EdG1Ast0KLTofGP_L80qNxVpbhdG8RjlZHjDxptxyaeEQZv7vn2DywFKxsFcPLLcy7nhhTSpu0bCgpR83pZik-Ux7ElUTsw6gI5RlJzhOZw8kKz8JS_6UAI8xdZxiClANzLnTjaZNaqLjCHOPEfpU]
 
 - 이 논문의 저자들은 요약, 기계 번역, 이미지 캡션 및 데이터 텍스트 생성을 포함한 여러 텍스트 생성 작업에 대해 MoverScore를 평가함.
 
