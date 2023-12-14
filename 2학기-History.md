@@ -32,7 +32,7 @@
 
 - > 한 시퀀스의 의미론적 관련 단어를 다른 시퀀스의 각각의 단어에 매핑할 수 있다.
 
-[https://lh7-us.googleusercontent.com/R0EdG1Ast0KLTofGP_L80qNxVpbhdG8RjlZHjDxptxyaeEQZv7vn2DywFKxsFcPLLcy7nhhTSpu0bCgpR83pZik-Ux7ElUTsw6gI5RlJzhOZw8kKz8JS_6UAI8xdZxiClANzLnTjaZNaqLjCHOPEfpU](https://lh7-us.googleusercontent.com/R0EdG1Ast0KLTofGP_L80qNxVpbhdG8RjlZHjDxptxyaeEQZv7vn2DywFKxsFcPLLcy7nhhTSpu0bCgpR83pZik-Ux7ElUTsw6gI5RlJzhOZw8kKz8JS_6UAI8xdZxiClANzLnTjaZNaqLjCHOPEfpU]
+![](https://lh7-us.googleusercontent.com/R0EdG1Ast0KLTofGP_L80qNxVpbhdG8RjlZHjDxptxyaeEQZv7vn2DywFKxsFcPLLcy7nhhTSpu0bCgpR83pZik-Ux7ElUTsw6gI5RlJzhOZw8kKz8JS_6UAI8xdZxiClANzLnTjaZNaqLjCHOPEfpU)
 
 - 이 논문의 저자들은 요약, 기계 번역, 이미지 캡션 및 데이터 텍스트 생성을 포함한 여러 텍스트 생성 작업에 대해 MoverScore를 평가함.
 
@@ -46,11 +46,11 @@
 
 - 이는 MoverScore가 텍스트 생성 시스템에 대한 더 **"인간과 같은" 평가**와 비슷한 지표를 제공한다는 것을 시사함
 
-[https://lh7-us.googleusercontent.com/5e00BrtfxBW8LwwweJ7ewE_Z-ShfBNPf_d1w3dVnL5Tyw2dchzfiSnwEAWInRzmWJi0P96wwmOEQM_E4YuGaufHGT1nCvE0GqjMftjceJGKefGU0h473xODXX5BCFpy810KwLxMMBFXc3hxz-Ez3Pww](https://lh7-us.googleusercontent.com/5e00BrtfxBW8LwwweJ7ewE_Z-ShfBNPf_d1w3dVnL5Tyw2dchzfiSnwEAWInRzmWJi0P96wwmOEQM_E4YuGaufHGT1nCvE0GqjMftjceJGKefGU0h473xODXX5BCFpy810KwLxMMBFXc3hxz-Ez3Pww)
+![](https://lh7-us.googleusercontent.com/5e00BrtfxBW8LwwweJ7ewE_Z-ShfBNPf_d1w3dVnL5Tyw2dchzfiSnwEAWInRzmWJi0P96wwmOEQM_E4YuGaufHGT1nCvE0GqjMftjceJGKefGU0h473xODXX5BCFpy810KwLxMMBFXc3hxz-Ez3Pww)
 
 ### 데모
 
-[https://lh7-us.googleusercontent.com/e0NJnWXyttGQ4uhulbo2NdnuHlD7GnklJeNMSdmk4799BGwrBIyit4xp6FgaePuuGUPhf8EuDNE88NNBEnXgtHqqErSzu28MujsF2xuFDU0SyqTHHeieNnxJfxqgj_XUfWumAzNBjHlv7otbM_Oy29o](https://lh7-us.googleusercontent.com/e0NJnWXyttGQ4uhulbo2NdnuHlD7GnklJeNMSdmk4799BGwrBIyit4xp6FgaePuuGUPhf8EuDNE88NNBEnXgtHqqErSzu28MujsF2xuFDU0SyqTHHeieNnxJfxqgj_XUfWumAzNBjHlv7otbM_Oy29o)
+![](https://lh7-us.googleusercontent.com/e0NJnWXyttGQ4uhulbo2NdnuHlD7GnklJeNMSdmk4799BGwrBIyit4xp6FgaePuuGUPhf8EuDNE88NNBEnXgtHqqErSzu28MujsF2xuFDU0SyqTHHeieNnxJfxqgj_XUfWumAzNBjHlv7otbM_Oy29o)
 
 ---
 
@@ -81,4 +81,4 @@
 
 예시
 
-[https://lh7-us.googleusercontent.com/99T6FJvrUHATK16d8sVJawwW9-g5KzzR9BFzSdWGSU2Q-IjdJo7z9JU9NH2OLFDtrkVoce0bNaRrtPhtthKmf6CeTzY0clsTPDoH4OgQuUI_cHBIj0vbE3v64MLta8c9BjheG-xwkGrUocfSfCV0IyE](https://lh7-us.googleusercontent.com/99T6FJvrUHATK16d8sVJawwW9-g5KzzR9BFzSdWGSU2Q-IjdJo7z9JU9NH2OLFDtrkVoce0bNaRrtPhtthKmf6CeTzY0clsTPDoH4OgQuUI_cHBIj0vbE3v64MLta8c9BjheG-xwkGrUocfSfCV0IyE)
+![](https://lh7-us.googleusercontent.com/99T6FJvrUHATK16d8sVJawwW9-g5KzzR9BFzSdWGSU2Q-IjdJo7z9JU9NH2OLFDtrkVoce0bNaRrtPhtthKmf6CeTzY0clsTPDoH4OgQuUI_cHBIj0vbE3v64MLta8c9BjheG-xwkGrUocfSfCV0IyE)
